@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rescuing.ai — Premium AI Domain For Sale</title>
+  <meta name="description" content="Rescuing.ai is a premium AI domain name available for purchase. Perfect for AI safety, disaster response, healthcare, or any rescue-focused AI venture.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --blue: #0066FF;
+      --blue-dark: #0052CC;
+      --blue-light: #E6F0FF;
+      --accent: #00D4AA;
+      --accent-dark: #00B894;
+      --dark: #0A0E1A;
+      --gray-900: #111827;
+      --gray-700: #374151;
+      --gray-500: #6B7280;
+      --gray-300: #D1D5DB;
+      --gray-100: #F3F4F6;
+      --white: #FFFFFF;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--dark);
+      color: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Animated background ── */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background-image:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,102,255,.15) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 80% 80%, rgba(0,212,170,.08) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .bg-grid::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 70%);
+    }
+
+    /* ── Floating particles ── */
+    .particles {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 50%;
+      opacity: 0;
+      animation: float-up linear infinite;
+    }
+
+    @keyframes float-up {
+      0% { transform: translateY(100vh) scale(0); opacity: 0; }
+      10% { opacity: .6; }
+      90% { opacity: .3; }
+      100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+    }
+
+    .particle:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+    .particle:nth-child(2) { left: 25%; animation-duration: 12s; animation-delay: 2s; width: 3px; height: 3px; background: var(--blue); }
+    .particle:nth-child(3) { left: 45%; animation-duration: 10s; animation-delay: 4s; }
+    .particle:nth-child(4) { left: 60%; animation-duration: 14s; animation-delay: 1s; width: 5px; height: 5px; }
+    .particle:nth-child(5) { left: 78%; animation-duration: 9s; animation-delay: 3s; background: var(--blue); }
+    .particle:nth-child(6) { left: 90%; animation-duration: 11s; animation-delay: 5s; width: 3px; height: 3px; }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Header ── */
+    header {
+      padding: 24px 0;
+      position: relative;
+      z-index: 10;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      color: var(--gray-300);
+    }
+
+    .logo span { color: var(--accent); }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0,212,170,.1);
+      border: 1px solid rgba(0,212,170,.25);
+      color: var(--accent);
+      font-size: .75rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .badge::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      border-radius: 50%;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(0,212,170,.4); }
+      50% { opacity: .7; box-shadow: 0 0 0 6px rgba(0,212,170,0); }
+    }
+
+    /* ── Hero ── */
+    .hero {
+      padding: 80px 0 60px;
+      text-align: center;
+    }
+
+    .hero-label {
+      display: inline-block;
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--blue);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 .domain-text {
+      background: linear-gradient(135deg, var(--white) 0%, var(--gray-300) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero h1 .tld {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--blue) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      color: var(--gray-500);
+      font-weight: 400;
+      margin-top: 20px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+
+    .hero-tagline strong {
+      color: var(--gray-300);
+      font-weight: 600;
+    }
+
+    /* ── CTA Section ── */
+    .cta-section {
+      text-align: center;
+      padding: 40px 0 80px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 20px 48px;
+      border-radius: 16px;
+      transition: all .3s ease;
+      box-shadow: 0 4px 24px rgba(0,102,255,.3), 0 0 0 0 rgba(0,102,255,0);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,.15) 0%, transparent 50%);
+      opacity: 0;
+      transition: opacity .3s;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 40px rgba(0,102,255,.45), 0 0 0 3px rgba(0,102,255,.15);
+    }
+
+    .cta-btn:hover::before { opacity: 1; }
+
+    .cta-btn svg {
+      transition: transform .3s;
+    }
+
+    .cta-btn:hover svg {
+      transform: translateX(4px);
+    }
+
+    .cta-sub {
+      margin-top: 16px;
+      font-size: .85rem;
+      color: var(--gray-500);
+    }
+
+    .cta-sub a {
+      color: var(--gray-300);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ── Stats ── */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: rgba(255,255,255,.05);
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 80px;
+    }
+
+    .stat {
+      background: rgba(10,14,26,.8);
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      background: linear-gradient(135deg, var(--white), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-label {
+      font-size: .8rem;
+      color: var(--gray-500);
+      margin-top: 6px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    /* ── Why Section ── */
+    .why {
+      padding: 40px 0 80px;
+    }
+
+    .section-title {
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -.03em;
+      line-height: 1.15;
+      margin-bottom: 48px;
+      max-width: 560px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: 20px;
+      padding: 36px 32px;
+      transition: all .4s ease;
+    }
+
+    .card:hover {
+      background: rgba(255,255,255,.05);
+      border-color: rgba(0,212,170,.15);
+      transform: translateY(-4px);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 1.4rem;
+    }
+
+    .card-icon.blue { background: rgba(0,102,255,.12); }
+    .card-icon.green { background: rgba(0,212,170,.12); }
+    .card-icon.purple { background: rgba(139,92,246,.12); }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -.01em;
+    }
+
+    .card p {
+      font-size: .92rem;
+      color: var(--gray-500);
+      line-height: 1.65;
+    }
+
+    /* ── Use Cases ── */
+    .use-cases {
+      padding: 40px 0 80px;
+    }
+
+    .use-case-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .use-case {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 24px;
+      background: rgba(255,255,255,.02);
+      border: 1px solid rgba(255,255,255,.04);
+      border-radius: 16px;
+      transition: all .3s;
+    }
+
+    .use-case:hover {
+      background: rgba(255,255,255,.04);
+      border-color: rgba(0,102,255,.15);
+    }
+
+    .use-case-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(0,102,255,.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .use-case h4 {
+      font-size: .95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .use-case p {
+      font-size: .82rem;
+      color: var(--gray-500);
+      line-height: 1.5;
+    }
+
+    /* ── Bottom CTA ── */
+    .bottom-cta {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .bottom-cta-box {
+      background: linear-gradient(135deg, rgba(0,102,255,.08) 0%, rgba(0,212,170,.06) 100%);
+      border: 1px solid rgba(0,102,255,.15);
+      border-radius: 28px;
+      padding: 64px 40px;
+    }
+
+    .bottom-cta-box h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -.03em;
+      margin-bottom: 16px;
+    }
+
+    .bottom-cta-box p {
+      color: var(--gray-500);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin: 0 auto 32px;
+      line-height: 1.6;
+    }
+
+    /* ── Footer ── */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid rgba(255,255,255,.05);
+      text-align: center;
+    }
+
+    footer p {
+      font-size: .8rem;
+      color: var(--gray-700);
+    }
+
+    footer a {
+      color: var(--gray-500);
+      text-decoration: none;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .hero { padding: 50px 0 40px; }
+      .stats { grid-template-columns: 1fr; }
+      .use-case-grid { grid-template-columns: 1fr; }
+      .cta-btn { padding: 18px 36px; font-size: 1.05rem; }
+      .bottom-cta-box { padding: 48px 24px; }
+    }
+
+    /* ── Animations on scroll ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">rescuing<span>.ai</span></div>
+      <div class="badge">Premium Domain</div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-label">Premium .AI Domain For Sale</div>
+      <h1>
+        <span class="domain-text">rescuing</span><span class="tld">.ai</span>
+      </h1>
+      <p class="hero-tagline">
+        Own the definitive domain for <strong>AI-powered rescue</strong> &mdash; a once-in-a-generation brand that tells the world exactly what you do.
+      </p>
+    </div>
+  </section>
+
+  <!-- Primary CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <a class="cta-btn" href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener">
+        Make an Offer Now
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="cta-sub">Listed on <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener">Sedo.com</a> &mdash; safe &amp; secure transaction</p>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="container">
+    <div class="stats reveal">
+      <div class="stat">
+        <div class="stat-value">10 Letters</div>
+        <div class="stat-label">Short & Memorable</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">.AI TLD</div>
+        <div class="stat-label">Highest-demand extension</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">1 Word</div>
+        <div class="stat-label">Real English keyword</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why this domain -->
+  <section class="why">
+    <div class="container">
+      <div class="section-title reveal">Why Rescuing.ai</div>
+      <h2 class="section-heading reveal">A brand that sells itself before you say a word.</h2>
+
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card-icon blue">&#9889;</div>
+          <h3>Instant Authority</h3>
+          <p>"Rescuing.ai" communicates purpose and expertise the moment someone sees it. No explaining needed &mdash; your audience immediately understands you use AI to save, protect, and recover.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon green">&#127793;</div>
+          <h3>Massive Market Potential</h3>
+          <p>AI safety, disaster response, healthcare triage, cybersecurity incident response, data recovery &mdash; this domain sits at the intersection of AI and billion-dollar rescue markets.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon purple">&#128142;</div>
+          <h3>Appreciating Asset</h3>
+          <p>Premium .AI domains have surged in value as every industry races to adopt artificial intelligence. Short, keyword-rich .AI domains are increasingly scarce and increasingly valuable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases -->
+  <section class="use-cases">
+    <div class="container">
+      <div class="section-title reveal">Potential Use Cases</div>
+      <h2 class="section-heading reveal">One domain, endless possibilities.</h2>
+
+      <div class="use-case-grid">
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#128657;</div>
+          <div>
+            <h4>Emergency & Disaster Response</h4>
+            <p>AI-driven systems that coordinate rescue operations, predict disasters, and save lives in real time.</p>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#128737;</div>
+          <div>
+            <h4>Cybersecurity & Data Recovery</h4>
+            <p>Intelligent threat detection and automated incident response that rescues businesses from breaches.</p>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#127973;</div>
+          <div>
+            <h4>Healthcare & Medical AI</h4>
+            <p>Triage systems, early diagnosis, and patient monitoring that rescue outcomes in critical care.</p>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#127758;</div>
+          <div>
+            <h4>AI Safety & Alignment</h4>
+            <p>The perfect home for an organization dedicated to ensuring AI benefits humanity &mdash; "rescuing" the future.</p>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#128062;</div>
+          <div>
+            <h4>Wildlife & Conservation</h4>
+            <p>AI-powered tracking and protection of endangered species, anti-poaching intelligence, and habitat monitoring.</p>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <div class="use-case-icon">&#128176;</div>
+          <div>
+            <h4>Financial Recovery</h4>
+            <p>Fraud detection, debt recovery optimization, and AI-driven financial rescue for businesses and individuals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section class="bottom-cta">
+    <div class="container">
+      <div class="bottom-cta-box reveal">
+        <h2>Don't let someone else claim it.</h2>
+        <p>Premium single-word .AI domains are disappearing fast. Secure rescuing.ai today and own the brand that defines AI-powered rescue.</p>
+        <a class="cta-btn" href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener">
+          Buy Rescuing.ai
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>rescuing.ai is listed for sale via <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener">Sedo.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Scroll reveal -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
